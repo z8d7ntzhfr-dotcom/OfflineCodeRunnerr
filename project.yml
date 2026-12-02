@@ -7,9 +7,9 @@ packages:
   PythonKit:
     url: https://github.com/pvieito/PythonKit.git
     from: "0.5.0"
-  PythonAppleSupport:
-    url: https://github.com/beeware/Python-Apple-support.git
-    exactVersion: "3.12-b1"
+  
+    
+    
 targets:
   OfflineCodeRunner:
     type: application
@@ -17,8 +17,8 @@ targets:
     sources: [Sources]
     dependencies:
       - package: PythonKit
-      - package: PythonAppleSupport
-        product: Python
+      
+      
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.example.offlinecoderunner
