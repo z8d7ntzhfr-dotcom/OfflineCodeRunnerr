@@ -17,7 +17,8 @@ jobs:
           xcodebuild -project OfflineCodeRunner.xcodeproj \
             -scheme OfflineCodeRunner \
             -sdk iphoneos \
-            -configuration Release \
+            -configuration Release -skipPackageUpdates \
+
             -derivedDataPath build \
             CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY="" \
             build
