@@ -9,7 +9,7 @@ packages:
     from: "0.5.0"
   PythonAppleSupport:
     url: https://github.com/beeware/Python-Apple-support.git
-    from: "3.12-b1"
+    exactVersion: "3.12-b1"
 targets:
   OfflineCodeRunner:
     type: application
