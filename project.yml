@@ -1,0 +1,35 @@
+name: OfflineCodeRunner
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+packages:
+  PythonKit:
+    url: https://github.com/pvieito/PythonKit.git
+    from: "0.5.0"
+  PythonAppleSupport:
+    url: https://github.com/beeware/Python-Apple-support.git
+    from: "3.12-b1"
+targets:
+  OfflineCodeRunner:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    dependencies:
+      - package: PythonKit
+      - package: PythonAppleSupport
+        product: Python
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.offlinecoderunner
+        SWIFT_VERSION: "5.0"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Code Runner"
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight"
+        MARKETING_VERSION: "1.1"
+        CURRENT_PROJECT_VERSION: "2"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGN_IDENTITY: ""
